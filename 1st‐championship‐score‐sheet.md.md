@@ -1,4 +1,4 @@
-|Game#|Akash|Abhi|Ani|Naati|Prateek|
+|Game ID|Akash|Abhi|Ani|Naati|Prateek|
 |---|---|---|---|---|---|
 |1|0|310|310|310|310|
 |2|400|0|0|420|400|
