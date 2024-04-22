@@ -1,4 +1,4 @@
-# 6th Championship
+
 
 |    | Player   |   Wins |   TotalGames |   AvgPoints |   TotalPoints |   WinPercentage |
 |---:|:---------|-------:|-------------:|------------:|--------------:|----------------:|
