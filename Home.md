@@ -20,6 +20,6 @@ This is the official page of the **3 of Spades World Championship**!
 
 | #Championship | Name of Championship             | Location    | Dates                    | Year | Number of Games | Winner                 | Second               | Third | Other players |
 | ------------- | -------------------------------- | ----------- | ------------------------ | ---- | --------------- | ---------------------- | -------------------- | ----- | ------------- |
-| 2             | Ashirvad Mini Championship       | London 🇬🇧   | April 18-23<sup>rd</sup> | 2024 | 156             | Prateek <sup>🏆x1</sup> | Akash <sup>🏆x4</sup> | Nats  | Abhi          |
+| 2             | Ashirvad Mini Championship       | London 🇬🇧   | April 18-23<sup>rd</sup> | 2024 | 156             | Prateek <sup>🏆x1</sup> | Akash <sup>🏆x6</sup> | Nats  | Abhi          |
 | 1             | Tropical Runtz Mini Championship | Coventry 🇬🇧 | October 28<sup>th</sup>  | 2023 | 17              | Prateek <sup>🏆x1</sup> | Akash <sup>🏆x4</sup> | Nats  | Naati         |
 
