@@ -21,11 +21,12 @@ This is the official page of the **3 of Spades World Championship**!
 
 # Mini-Championships
 
-| #    | Name of Championship                  | Location    | Dates                    | Year | #Games | Winner           | Second         | Third | Other players    |
-| ---- | ------------------------------------- | ----------- | ------------------------ | ---- | ------ | ---------------- | -------------- | ----- | ---------------- |
-| 3    | "Nats has meetings" Mini Championship | London 🇬🇧   | May 26-28<sup>th</sup>   | 2024 | 18     | Abhi             | Akash $^{🏆_6}$ | Ani   | Prateek $^{🏆_1}$ |
-| 2    | Ashirvad Mini Championship            | London 🇬🇧   | April 18-23<sup>rd</sup> | 2024 | 156    | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$ | Nats  | Abhi             |
-| 1    | Tropical-Runtz Mini Championship      | Coventry 🇬🇧 | October 28<sup>th</sup>  | 2023 | 17     | Prateek $^{🏆_1}$ | Akash $^{🏆_4}$ | Nats  | Naati            |
+| #    | Name of Championship                  | Location    | Dates                         | Year | #Games | Winner           | Second           | Third         | Other players    |
+| ---- | ------------------------------------- | ----------- | ----------------------------- | ---- | ------ | ---------------- | ---------------- | ------------- | ---------------- |
+| 4    | "I scored for 10£" Mini Championship  | London 🇬🇧   | September  13-15<sup>th</sup> | 2024 | 64     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$ | Skanda           |
+| 3    | "Nats has meetings" Mini Championship | London 🇬🇧   | May 26-28<sup>th</sup>        | 2024 | 18     | Abhi             | Akash $^{🏆_6}$   | Ani           | Prateek $^{🏆_1}$ |
+| 2    | Ashirvad Mini Championship            | London 🇬🇧   | April 18-23<sup>rd</sup>      | 2024 | 156    | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats          | Abhi             |
+| 1    | Tropical-Runtz Mini Championship      | Coventry 🇬🇧 | October 28<sup>th</sup>       | 2023 | 17     | Prateek $^{🏆_1}$ | Akash $^{🏆_4}$   | Nats          | Naati            |
 
 
 
