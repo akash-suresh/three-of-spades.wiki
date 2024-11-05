@@ -36,7 +36,7 @@ This is the official page of the **3 of Spades World Championship**!
 | ---- | -------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | -------------- | ---------------- | ---------------- |
 | 4    | BA119 - Tiny on Air  | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36     | Akash $^{🏆_6}$ | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
 | 3    | Darshi wedding       | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$ | Skanda           | Nats $^{🏆_1}$    |
-| 2    |                      | London :uk:                   |                                                 | 2024 |        |                |                  |                  |
+| 2    | Skanda in London     | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$    | Skanda           |
 | 1    | Yorkshire Dales      | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39     | Nats $^{🏆_1}$  | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ |
 
 # International-Friendlies
