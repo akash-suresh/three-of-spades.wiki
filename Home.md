@@ -32,9 +32,12 @@ This is the official page of the **3 of Spades World Championship**!
 
 # Tiny-Championships
 
-| #    | Name of Championship | Location | Dates                   | Year | #Games | Winner        | Second         | Third            |
-| ---- | -------------------- | -------- | ----------------------- | ---- | ------ | ------------- | -------------- | ---------------- |
-| 1    | Yorkshire Dales      | Leeds 🇬🇧 | June 28-30<sup>th</sup> | 2024 | 39     | Nats $^{🏆_1}$ | Akash $^{🏆_6}$ | Prateek $^{🏆_1}$ |
+| #    | Name of Championship | Location                      | Dates                                           | Year | #Games | Winner         | Second         | Third            |
+| ---- | -------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | -------------- | -------------- | ---------------- |
+| 4    | BA119                | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 |        |                |                | Nats $^{🏆_1}$    |
+| 3    | Darshi wedding       | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$ | Skanda         | Nats $^{🏆_1}$    |
+| 2    |                      | London :uk:                   |                                                 | 2024 |        |                |                |                  |
+| 1    | Yorkshire Dales      | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39     | Nats $^{🏆_1}$  | Akash $^{🏆_6}$ | Prateek $^{🏆_1}$ |
 
 # International-Friendlies
 
@@ -42,4 +45,3 @@ This is the official page of the **3 of Spades World Championship**!
 | ---- | -------------------- | ------------------- | ---------------------- | ---- | ------ | -------------- | ------------- | ------- | ------------------ |
 | 2    | Blue Bottom          | Canary Islands :es: | June 1-10<sup>th</sup> | 2024 | 61     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$ | Shreyas | Darshan<br />Priya |
 | 1    | -                    | London 🇬🇧           | -                      | 2024 |        | Abhi           |               |         |                    |
-
