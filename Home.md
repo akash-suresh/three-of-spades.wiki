@@ -41,8 +41,8 @@ This is the official page of the **3 of Spades World Championship**!
 
 # International-Friendlies
 
-| #    | Name of Championship | Location            | Dates                  | Year | #Games | Winner         | Second        | Third   | Other players      |
-| ---- | -------------------- | ------------------- | ---------------------- | ---- | ------ | -------------- | ------------- | ------- | ------------------ |
-| 2    | Blue Bottom          | Canary Islands :es: | June 1-10<sup>th</sup> | 2024 | 61     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$ | Shreyas | Darshan<br />Priya |
-| 1    | -                    | London 🇬🇧           | -                      | 2024 |        | Abhi           |               |         |                    |
+| #    | Name of Championship | Location            | Dates                  | Year | #Games | Winner         | Second         | Third     | Other players             |
+| ---- | -------------------- | ------------------- | ---------------------- | ---- | ------ | -------------- | -------------- | --------- | ------------------------- |
+| 2    | Blue Bottom          | Canary Islands :es: | June 1-10<sup>th</sup> | 2024 | 61     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$  | Shreyas   | Darshan<br />Priya        |
+| 1    | Chicken Wings        | London 🇬🇧           | April 18<sup>th</sup>  | 2024 | 9      | Abhi           | Akash $^{🏆_6}$ | Yandigeri | Nats<br/>Prateek $^{🏆_1}$ |
 
