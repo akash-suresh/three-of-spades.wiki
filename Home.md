@@ -35,6 +35,7 @@ This is the official page of the **3 of Spades World Championship**!
 
 | #    | Name of Championship | Location                      | Dates                                           | Year | #Games | Winner         | Second           | Third            |
 | ---- | -------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | -------------- | ---------------- | ---------------- |
+| 5    | Winter wonderland    | London :uk:                   | November 22-23<sup>rd</sup>                     | 2024 | 58     | Akash $^{🏆_6}$ | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
 | 4    | BA119 - Tiny on Air  | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36     | Akash $^{🏆_6}$ | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
 | 3    | Darshi wedding       | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$ | Skanda           | Nats $^{🏆_1}$    |
 | 2    | Skanda in London     | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$    | Skanda           |
