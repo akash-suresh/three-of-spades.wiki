@@ -23,7 +23,8 @@ This is the official page of the **3 of Spades World Championship**!
 
 | #    | Name of Championship                  | Location          | Dates                         | Year | #Games | Winner                 | Second           | Third         | Other players    |
 | ---- | ------------------------------------- | ----------------- | ----------------------------- | ---- | ------ | ---------------------- | ---------------- | ------------- | ---------------- |
-| 7    |                                       | London :uk:       | February 1<sup>st</sup>       | 2025 | 48     | Prateek $^{🏆_1}$       | Akash $^{🏆_6}$   | Nats $^{🏆_1}$ | Ani              |
+| 8    | Abhi in London                        | London :uk:       | August                        | 2025 |        |                        |                  |               |                  |
+| 7    | Chinese new year                      | London :uk:       | February 1<sup>st</sup>       | 2025 | 48     | Prateek $^{🏆_1}$       | Akash $^{🏆_6}$   | Nats $^{🏆_1}$ | Ani              |
 | 6    | MCL Surgery                           | Bengaluru :india: | December 5-6<sup>th</sup>     | 2024 | 25     | Akash $^{🏆_6}$, Skanda | -                | Nats $^{🏆_1}$ | Leela            |
 | 5    | The one with the Handicap             | London :uk:       | November 23-24<sup>th</sup>   | 2024 | 27     | Akash $^{🏆_6}$         | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$ | Chirag<br/>Ani   |
 | 4    | "I scored for 10£" Mini Championship  | London 🇬🇧         | September  13-15<sup>th</sup> | 2024 | 64     | Akash $^{🏆_6}$         | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$ | Skanda           |
@@ -35,17 +36,23 @@ This is the official page of the **3 of Spades World Championship**!
 
 # Tiny-Championships
 
-| #    | Name of Championship    | Location                      | Dates                                           | Year | #Games | Winner           | Second           | Third            |
-| ---- | ----------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | ---------------- | ---------------- | ---------------- |
-| 9    | The triple wedding trip | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 8    |                         | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42     | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
-| 7    | New Year Bash 2025      | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 6    | One more India trip     | Bengaluru :india:             | December 1-27<sup>st</sup>                      | 2024 | 39     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 5    | Winter wonderland       | London :uk:                   | November 22-23<sup>rd</sup>                     | 2024 | 58     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 4    | BA119 - Tiny on Air     | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 3    | Darshi wedding          | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$   | Skanda           | Nats $^{🏆_1}$    |
-| 2    | Skanda in London        | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 1    | Yorkshire Dales         | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39     | Nats $^{🏆_1}$    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ |
+| #    | Name of Championship      | Location                      | Dates                                           | Year | #Games | Winner           | Second           | Third            |
+| ---- | ------------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | ---------------- | ---------------- | ---------------- |
+| 15   | Pearl Harbor Championship | London :uk:                   | February 20-22<sup>nd</sup>                     | 2026 |        |                  |                  |                  |
+| 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 |        |                  |                  |                  |
+| 13   | Winter championship       | London :uk:                   | November                                        | 2025 |        |                  |                  |                  |
+| 12   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 |        |                  |                  |                  |
+| 11   | P got a job               | London :uk:                   | July                                            | 2025 |        | Akash            |                  |                  |
+| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |        | Prateek/Nats?    |                  |                  |
+| 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 8    |                           | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42     | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
+| 7    | New Year Bash 2025        | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 6    | One more India trip       | Bengaluru :india:             | December 1-27<sup>st</sup>                      | 2024 | 39     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 5    | Winter wonderland         | London :uk:                   | November 22-23<sup>rd</sup>                     | 2024 | 58     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 4    | BA119 - Tiny on Air       | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 3    | Darshi wedding            | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$   | Skanda           | Nats $^{🏆_1}$    |
+| 2    | Skanda in London          | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 1    | Yorkshire Dales           | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39     | Nats $^{🏆_1}$    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ |
 
 # International-Friendlies
 
@@ -55,3 +62,4 @@ This is the official page of the **3 of Spades World Championship**!
 | 3    | Lot of twigs in a cover | Bengaluru :india:   | December 17<sup>th</sup> | 2024 | 12     | Nats $^{🏆_1}$  | Akash $^{🏆_6}$ | Abhi          | Naati                     |
 | 2    | Blue Bottom             | Canary Islands :es: | June 1-10<sup>th</sup>   | 2024 | 61     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$  | Shreyas       | Darshan<br />Priya        |
 | 1    | Chicken Wings           | London 🇬🇧           | April 18<sup>th</sup>    | 2024 | 9      | Abhi           | Akash $^{🏆_6}$ | Yandigeri     | Nats<br/>Prateek $^{🏆_1}$ |
+
