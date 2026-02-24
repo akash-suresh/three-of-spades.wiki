@@ -42,6 +42,7 @@ This is the official page of the **3 of Spades World Championship**!
 | 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 | Done   |                  |                  |                  |
 | 13   | Winter championship       | London :uk:                   | November                                        | 2025 | Done   |                  |                  |                  |
 | 12   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 |        |                  |                  |                  |
+|      | Another tiny?             |                               |                                                 |      |        |                  |                  |                  |
 | 11   | P got a job               | London :uk:                   | July                                            | 2025 |        | Akash            |                  |                  |
 | 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |        | Prateek/Nats?    |                  |                  |
 | 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
