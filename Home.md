@@ -38,9 +38,9 @@ This is the official page of the **3 of Spades World Championship**!
 
 | #    | Name of Championship      | Location                      | Dates                                           | Year | #Games | Winner           | Second           | Third            |
 | ---- | ------------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | ---------------- | ---------------- | ---------------- |
-| 15   | Pearl Harbor Championship | London :uk:                   | February 20-22<sup>nd</sup>                     | 2026 |        |                  |                  |                  |
-| 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 |        |                  |                  |                  |
-| 13   | Winter championship       | London :uk:                   | November                                        | 2025 |        |                  |                  |                  |
+| 15   | Pearl Harbor Championship | London :uk:                   | February 20-22<sup>nd</sup>                     | 2026 | Done   |                  |                  |                  |
+| 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 | Done   |                  |                  |                  |
+| 13   | Winter championship       | London :uk:                   | November                                        | 2025 | Done   |                  |                  |                  |
 | 12   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 |        |                  |                  |                  |
 | 11   | P got a job               | London :uk:                   | July                                            | 2025 |        | Akash            |                  |                  |
 | 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |        | Prateek/Nats?    |                  |                  |
@@ -62,4 +62,3 @@ This is the official page of the **3 of Spades World Championship**!
 | 3    | Lot of twigs in a cover | Bengaluru :india:   | December 17<sup>th</sup> | 2024 | 12     | Nats $^{🏆_1}$  | Akash $^{🏆_6}$ | Abhi          | Naati                     |
 | 2    | Blue Bottom             | Canary Islands :es: | June 1-10<sup>th</sup>   | 2024 | 61     | Akash $^{🏆_6}$ | Nats $^{🏆_1}$  | Shreyas       | Darshan<br />Priya        |
 | 1    | Chicken Wings           | London 🇬🇧           | April 18<sup>th</sup>    | 2024 | 9      | Abhi           | Akash $^{🏆_6}$ | Yandigeri     | Nats<br/>Prateek $^{🏆_1}$ |
-
