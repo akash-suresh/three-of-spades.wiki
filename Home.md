@@ -36,24 +36,24 @@ This is the official page of the **3 of Spades World Championship**!
 
 # Tiny-Championships
 
-| #    | Name of Championship      | Location                      | Dates                                           | Year | #Games | Winner           | Second           | Third            |
-| ---- | ------------------------- | ----------------------------- | ----------------------------------------------- | ---- | ------ | ---------------- | ---------------- | ---------------- |
-| 15   | Pearl Harbor Championship | London :uk:                   | February 20-22<sup>nd</sup>                     | 2026 | Done   |                  |                  |                  |
-| 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 | Done   |                  |                  |                  |
-| 13   | Winter championship       | London :uk:                   | November                                        | 2025 | Done   |                  |                  |                  |
-| 12   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 |        |                  |                  |                  |
-|      | Another tiny?             |                               |                                                 |      |        |                  |                  |                  |
-| 11   | P got a job               | London :uk:                   | July                                            | 2025 |        | Akash            |                  |                  |
-| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |        | Prateek/Nats?    |                  |                  |
-| 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 8    |                           | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42     | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
-| 7    | New Year Bash 2025        | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 6    | One more India trip       | Bengaluru :india:             | December 1-27<sup>st</sup>                      | 2024 | 39     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 5    | Winter wonderland         | London :uk:                   | November 22-23<sup>rd</sup>                     | 2024 | 58     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 4    | BA119 - Tiny on Air       | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36     | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
-| 3    | Darshi wedding            | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32     | Akash $^{🏆_6}$   | Skanda           | Nats $^{🏆_1}$    |
-| 2    | Skanda in London          | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
-| 1    | Yorkshire Dales           | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39     | Nats $^{🏆_1}$    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ |
+| #    | Name of Championship      | Location                      | Dates                                           | Year | #Games    | Winner           | Second           | Third            |
+| ---- | ------------------------- | ----------------------------- | ----------------------------------------------- | ---- | --------- | ---------------- | ---------------- | ---------------- |
+| 15   | Pearl Harbor Championship | London :uk:                   | February 20-22<sup>nd</sup>                     | 2026 | Done      |                  |                  |                  |
+| 14   | New Year Bash 2026        | London :uk:                   | January 29-31<sup>st</sup>                      | 2026 | Done      |                  |                  |                  |
+| 13   | Winter championship       | London :uk:                   | November                                        | 2025 | Done      |                  |                  |                  |
+| 12   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 | Processed |                  |                  |                  |
+|      | Another tiny?             |                               |                                                 |      |           |                  |                  |                  |
+| 11   | P got a job               | London :uk:                   | July                                            | 2025 | Processed | Akash            |                  |                  |
+| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |           | Prateek/Nats?    |                  |                  |
+| 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22        | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 8    |                           | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42        | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
+| 7    | New Year Bash 2025        | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165       | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 6    | One more India trip       | Bengaluru :india:             | December 1-27<sup>st</sup>                      | 2024 | 39        | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 5    | Winter wonderland         | London :uk:                   | November 22-23<sup>rd</sup>                     | 2024 | 58        | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 4    | BA119 - Tiny on Air       | Global :globe_with_meridians: | November 4<sup>th</sup>                         | 2024 | 36        | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
+| 3    | Darshi wedding            | Bengaluru :india:             | October 12<sup>th</sup>-November 3<sup>rd</sup> | 2024 | 32        | Akash $^{🏆_6}$   | Skanda           | Nats $^{🏆_1}$    |
+| 2    | Skanda in London          | London :uk:                   | September 4-26<sup>th</sup>                     | 2024 | 76        | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
+| 1    | Yorkshire Dales           | Leeds 🇬🇧                      | June 28-30<sup>th</sup>                         | 2024 | 39        | Nats $^{🏆_1}$    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ |
 
 # International-Friendlies
 
