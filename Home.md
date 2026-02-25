@@ -45,7 +45,7 @@ This is the official page of the **3 of Spades World Championship**!
 | 13   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 | Done   |                  |                  |                  |
 | 12   | Another tiny?             | London :uk:                   | ?                                               | 2025 | Done   |                  |                  |                  |
 | 11   | P got a job               | London :uk:                   | July                                            | 2025 | Done   | Akash            |                  |                  |
-| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 | Done   | Prateek/Nats?    |                  |                  |
+| 10   | The one that was a draw   | London :uk:                   | April 11-13<sup>th</sup>                        | 2025 | Done   | Prateek/Nats?    |                  |                  |
 | 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
 | 8    | Chinese new year          | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42     | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
 | 7    | New Year Bash 2025        | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
