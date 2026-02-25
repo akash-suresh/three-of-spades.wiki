@@ -24,7 +24,7 @@ This is the official page of the **3 of Spades World Championship**!
 | #    | Name of Championship                  | Location          | Dates                         | Year | #Games | Winner                 | Second           | Third         | Other players    |
 | ---- | ------------------------------------- | ----------------- | ----------------------------- | ---- | ------ | ---------------------- | ---------------- | ------------- | ---------------- |
 | 9    | Abhi in London                        | London :uk:       | August                        | 2025 | Done   |                        |                  |               |                  |
-| 8    | Queens wood                           | London :uk:       | ?                             | 2025 | Done   |                        |                  |               |                  |
+| 8    | Queens wood                           | London :uk:       | April 12<sup>th</sup>         | 2025 | Done   |                        |                  |               |                  |
 | 7    | Chinese new year                      | London :uk:       | February 1<sup>st</sup>       | 2025 | 48     | Prateek $^{🏆_1}$       | Akash $^{🏆_6}$   | Nats $^{🏆_1}$ | Ani              |
 | 6    | MCL Surgery                           | Bengaluru :india: | December 5-6<sup>th</sup>     | 2024 | 25     | Akash $^{🏆_6}$, Skanda | -                | Nats $^{🏆_1}$ | Leela            |
 | 5    | The one with the Handicap             | London :uk:       | November 23-24<sup>th</sup>   | 2024 | 27     | Akash $^{🏆_6}$         | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$ | Chirag<br/>Ani   |
