@@ -23,7 +23,8 @@ This is the official page of the **3 of Spades World Championship**!
 
 | #    | Name of Championship                  | Location          | Dates                         | Year | #Games | Winner                 | Second           | Third         | Other players    |
 | ---- | ------------------------------------- | ----------------- | ----------------------------- | ---- | ------ | ---------------------- | ---------------- | ------------- | ---------------- |
-| 8    | Abhi in London                        | London :uk:       | August                        | 2025 |        |                        |                  |               |                  |
+| 9    | Abhi in London                        | London :uk:       | August                        | 2025 | Done   |                        |                  |               |                  |
+| 8    | Queens wood                           | London :uk:       | ?                             | 2025 | Done   |                        |                  |               |                  |
 | 7    | Chinese new year                      | London :uk:       | February 1<sup>st</sup>       | 2025 | 48     | Prateek $^{🏆_1}$       | Akash $^{🏆_6}$   | Nats $^{🏆_1}$ | Ani              |
 | 6    | MCL Surgery                           | Bengaluru :india: | December 5-6<sup>th</sup>     | 2024 | 25     | Akash $^{🏆_6}$, Skanda | -                | Nats $^{🏆_1}$ | Leela            |
 | 5    | The one with the Handicap             | London :uk:       | November 23-24<sup>th</sup>   | 2024 | 27     | Akash $^{🏆_6}$         | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$ | Chirag<br/>Ani   |
@@ -44,7 +45,7 @@ This is the official page of the **3 of Spades World Championship**!
 | 13   | Abhi debuts in Tiny       | London :uk:                   | August                                          | 2025 | Done   |                  |                  |                  |
 | 12   | Another tiny?             | London :uk:                   | ?                                               | 2025 | Done   |                  |                  |                  |
 | 11   | P got a job               | London :uk:                   | July                                            | 2025 | Done   | Akash            |                  |                  |
-| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 |        | Prateek/Nats?    |                  |                  |
+| 10   | The one that was a draw   | London :uk:                   | ?                                               | 2025 | Done   | Prateek/Nats?    |                  |                  |
 | 9    | The triple wedding trip   | Bengaluru :india:             | March 1-16<sup>th</sup>                         | 2025 | 22     | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    | Skanda           |
 | 8    | Chinese new year          | London :uk:                   | January 31<sup>st</sup>                         | 2025 | 42     | Prateek $^{🏆_1}$ | Akash $^{🏆_6}$   | Nats $^{🏆_1}$    |
 | 7    | New Year Bash 2025        | London :uk:                   | January 1-3<sup>rd</sup>                        | 2025 | 165    | Akash $^{🏆_6}$   | Prateek $^{🏆_1}$ | Nats $^{🏆_1}$    |
